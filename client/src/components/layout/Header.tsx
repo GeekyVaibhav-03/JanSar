@@ -30,7 +30,7 @@ const Header = () => {
             <Shield className="h-5 w-5 text-primary-foreground" />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="text-base font-bold text-foreground">OneNation</span>
+            <span className="text-base font-bold text-foreground">jansarthi</span>
             <span className="text-[10px] font-medium tracking-wider text-muted-foreground">PORTAL</span>
           </div>
         </Link>

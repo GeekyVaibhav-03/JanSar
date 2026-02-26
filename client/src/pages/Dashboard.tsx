@@ -19,7 +19,7 @@ const documents = [
 const notifications = [
   { text: "Your Birth Certificate application has been approved!", unread: true },
   { text: "Aadhaar Update is under review by the officer.", unread: true },
-  { text: "Welcome to OneNation Portal!", unread: false },
+  { text: "Welcome to jansarthi Portal!", unread: false },
 ];
 
 const Dashboard = () => {

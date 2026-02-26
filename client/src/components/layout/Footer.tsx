@@ -12,7 +12,7 @@ const Footer = () => {
                 <Shield className="h-5 w-5 text-accent-foreground" />
               </div>
               <div className="flex flex-col leading-none">
-                <span className="text-base font-bold">OneNation</span>
+                <span className="text-base font-bold">Jansarthi</span>
                 <span className="text-[10px] font-medium tracking-wider opacity-70">PORTAL</span>
               </div>
             </div>
@@ -41,7 +41,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center gap-2 text-sm opacity-80">
                 <Mail className="h-4 w-4" />
-                <span>help@onenation.gov.in</span>
+                <span>help@jansarthi.gov.in</span>
               </div>
             </div>
           </div>
@@ -64,7 +64,7 @@ const Footer = () => {
         <div className="mt-10 flex flex-col items-center gap-2 border-t border-primary-foreground/10 pt-6">
           <div className="flex items-center gap-2 text-xs opacity-60">
             <Globe className="h-3.5 w-3.5" />
-            <span>© 2026 OneNation Portal — Government of India</span>
+            <span>© 2026 Jansarthi Portal — Government of India</span>
           </div>
         </div>
       </div>
